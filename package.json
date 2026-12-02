@@ -1,0 +1,18 @@
+{
+  "name": "insta-dm-cleaner",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Extensão para Chrome/Brave que apaga em massa as conversas individuais da DM do Instagram, preservando os grupos.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.0.0"
+  }
+}
