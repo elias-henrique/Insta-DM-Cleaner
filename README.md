@@ -115,6 +115,20 @@ npm run lint
 npm run format
 ```
 
+## Autor
+
+Feito por **Elias Henrique**.
+
+<a href="https://www.linkedin.com/in/elias-henrique-silva-a1597a443/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Elias%20Henrique-0A66C2?logo=linkedin&logoColor=white" /></a>
+
+### Apoie o projeto
+
+Se a extensão te ajudou, me manda um Pix 😄
+
+```text
+0df18c80-055f-4488-8b9b-8f1326c68240
+```
+
 ## Aviso
 
 Projeto pessoal, sem vínculo com o Instagram ou a Meta. Ele automatiza cliques na interface web, então uma mudança no layout do Instagram pode quebrá-lo. Use por sua conta e risco.
