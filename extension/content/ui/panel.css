@@ -52,7 +52,11 @@
 .launcher {
   position: fixed;
   right: 20px;
-  bottom: 20px;
+  /*
+   * Until the user drags it (launcher-drag.js): above Instagram's "Mensagens" button, below the
+   * launchers of Insta DM Sender (168px) and Insta Follow Manager (240px).
+   */
+  bottom: 96px;
   z-index: 2147483646;
   width: 56px;
   height: 56px;
@@ -62,10 +66,20 @@
   cursor: pointer;
   filter: drop-shadow(0 8px 18px rgb(0 0 0 / 45%));
   transition: transform var(--transition);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 .launcher:hover {
   transform: translateY(-2px) scale(1.06);
+}
+
+.launcher--dragging,
+.launcher--dragging:hover {
+  cursor: grabbing;
+  transform: scale(1.1);
+  transition: none;
 }
 
 .launcher:focus-visible {
@@ -78,6 +92,7 @@
   display: block;
   width: 100%;
   height: 100%;
+  pointer-events: none;
 }
 
 /* ───────────── panel ───────────── */

@@ -10,6 +10,8 @@ export const StorageKey = Object.freeze({
   LEGACY_KEEP_LIST: "igdm-keep",
   /** Per-tab log history (sessionStorage), so it survives page reloads. */
   LOGS: "igdm-logs",
+  /** Where the user dragged the floating launcher. */
+  LAUNCHER_POSITION: "igdmLauncherPosition",
 });
 
 export const Limits = Object.freeze({

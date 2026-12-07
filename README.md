@@ -33,7 +33,7 @@
 ## Como usar
 
 1. Abra <https://www.instagram.com/direct/inbox/> com a janela maximizada.
-2. Clique no botão flutuante (canto inferior direito) ou no ícone da extensão.
+2. Clique no botão flutuante (canto inferior direito) ou no ícone da extensão. Arraste o botão flutuante para qualquer lugar da tela: ele fica onde você soltar, em todas as abas.
 3. Escolha **⚡ Apagar tudo direto** ou **1. Escanear** → revise → **2. Apagar marcadas**.
 
 > "Excluir conversa" apaga a conversa **só para você**: a outra pessoa continua com as mensagens.
@@ -86,6 +86,7 @@ extension/                     ← pasta carregada no navegador
 │       ├── panel.html         marcação do painel
 │       ├── panel.css          estilos (tokens de design, BEM)
 │       ├── panel.js           renderização e eventos (sem regra de negócio)
+│       ├── launcher-drag.js   botão flutuante arrastável, com a posição salva
 │       └── texts.js           todos os textos da interface
 └── icons/
 assets/brand/logo.png          logo original (fonte dos ícones)

@@ -1,6 +1,7 @@
-import { ROOT_ELEMENT_ID, Timing } from "../core/config.js";
+import { ROOT_ELEMENT_ID, StorageKey, Timing } from "../core/config.js";
 import { keepListStorage } from "../core/storage.js";
 import { normalize } from "../core/utils.js";
+import { makeDraggable } from "./launcher-drag.js";
 import { TEXT } from "./texts.js";
 
 const MARKUP_PATH = "content/ui/panel.html";
@@ -66,6 +67,7 @@ export class Panel {
     this.#delayInput = root.querySelector('[data-field="delay"]');
 
     for (const logo of root.querySelectorAll("[data-logo]")) logo.src = assetUrl(LOGO_PATH);
+    makeDraggable(root.querySelector(".launcher"), StorageKey.LAUNCHER_POSITION);
     this.#delayInput.value = String(Timing.DEFAULT_DELAY_S);
 
     root.addEventListener("click", (event) => this.#onClick(event));

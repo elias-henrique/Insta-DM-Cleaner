@@ -2,6 +2,17 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [Não lançado]
+
+### Adicionado
+- O botão flutuante pode ser arrastado para qualquer lugar da tela. Ele fica onde você soltar (preso ao canto mais
+  próximo, para não sumir quando a janela muda de tamanho) e na mesma posição em todas as abas do Instagram. Um
+  clique sem arrastar continua abrindo o painel.
+
+### Alterado
+- O botão flutuante começa um pouco mais acima (96 px do rodapé), sem cobrir o botão “Mensagens” do Instagram. O
+  Insta DM Sender e o Insta Follow Manager começam acima dele, para os três não ficarem um em cima do outro.
+
 ## [2.0.0] — 2026-12-02
 
 ### Alterado
